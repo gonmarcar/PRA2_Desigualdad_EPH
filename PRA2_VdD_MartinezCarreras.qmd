@@ -1,0 +1,211 @@
+---
+title: "Dinámica de la Desigualdad en Córdoba"
+subtitle: "Un análisis comparativo de Ingresos, Hogar, Género y Trabajo (2019-2025)."
+author: "Gonzalo Nicolás Martínez Carreras"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    embed-resources: true
+    cr-style:
+      narrative-background-color-overlay: "#ffffff"
+      narrative-text-color-overlay: "#2c3e50"
+      section-background-color: "#f8f9fa"
+editor: visual
+---
+
+## Introducción
+
+Este proyecto de visualización se propone narrar la situación económica de los hogares de la Ciudad de Córdoba contrastando dos momentos clave: el escenario pre-pandemia de 2019 y la realidad post-inflacionaria de 2025.
+
+Utilizando los microdatos de la Encuesta Permanente de Hogares (EPH), el análisis trasciende la mera descripción estadística para abordar una inquietud central: ¿Cómo ha reconfigurado la crisis inflacionaria la estructura de ingresos y las dinámicas de poder dentro del hogar?
+
+Este trabajo incorpora el Índice de Precios al Consumidor (IPC) para deflactar las series, permitiendo observar la evolución del poder de compra real y no la ilusión monetaria nominal. Bajo esta lente ajustada, la investigación se estructura en tres ejes fundamentales:
+
+1.  **La Erosión Asimétrica del Salario:** Analizar si la pérdida de poder adquisitivo ha castigado con mayor severidad a los trabajadores informales y cuentapropistas en comparación con los asalariados formales.
+
+2.  **El Poder Económico Femenino:** Contrastar la jefatura declarada en las encuestas con la jefatura económica real, calculada mediante el aporte porcentual de la mujer al ingreso total del hogar. Cabe destacar que esta perspectiva comparativa se realizará de manera transversal a lo largo de todo el trabajo.
+
+3.  **La Composición del Bienestar:** Evaluar si existe una mayor dependencia de ingresos no laborales (transferencias estatales, jubilaciones) en detrimento de los ingresos genuinos del trabajo. Y la cantidad de horas trabajadas para poder solventar los gastos.
+
+## 1. La Arquitectura de la Desigualdad
+
+La vulnerabilidad económica no es aleatoria; afecta a estructuras familiares específicas. Al desglosar los hogares por género y composición, emerge un patrón claro de responsabilidad desigual.
+
+::: {.flourish-embed .flourish-chart data-src="visualisation/27153295"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript>
+
+![chart visualization](https://public.flourish.studio/visualisation/27153295/thumbnail){width="100%"}
+
+</noscript>
+:::
+
+El contraste de categorías revela una profunda asimetría en el sostenimiento del hogar:
+
+-   **Monoparentalidad Femenina:** La brecha es contundente. La categoría Madre Sola con Hijos ocupa una porción significativa, mientras que su contraparte masculina, Padre Solo con Hijos, es muy pequeña. La crianza en solitario recae masivamente sobre las mujeres.
+
+-   **Autonomía Residencial:** La categoría Mujer Sola iguala o supera al Hombre Solo. La soledad residencial femenina es ya un fenómeno consolidado y no marginal. Incluso es muy probable que los hogares extendidos contengan otra parte de mujeres criando hijos, en casa de abuelos u otros.
+
+-   **Persistencia y Cambio:** Aunque la Pareja con Hijos sigue siendo la estructura mayoritaria, los hogares unipersonales y monoparentales sostienen un peso demográfico considerable.
+
+-   **Expansión y Vulnerabilidad:** Se observa un incremento en la cantidad total de hogares para 2025. Esta expansión, lejos de indicar prosperidad, refleja una fragmentación social donde la situación general de las mujeres se ve comparativamente más afectada y precarizada.
+
+## 2. La Erosión Asimétrica y la Brecha Estructural
+
+Analizamos ahora la fuente de sustento. Este gráfico desglosa el ingreso real por categoría ocupacional y género, revelando una doble desigualdad.
+
+::: {.flourish-embed .flourish-scatter data-src="visualisation/27091424"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript><img src="https://public.flourish.studio/visualisation/27091424/thumbnail" alt="scatter visualization" width="100%"/></noscript>
+:::
+
+Los datos confirman una jerarquía rígida y estancada:
+
+-   **La Informalidad:** Existe una escalerilla nítida. El empleo formal lidera los ingresos, mientras que la informalidad y el cuentapropismo actúan como un techo que impide el crecimiento real del salario.
+
+-   **Brecha de Género:** La desigualdad es sistémica. En todas las categorías, la mujer (burbuja roja) se ubica por debajo del hombre. Esta brecha es abismal en la categoría "Patrón", donde los hombres maximizan ingresos mientras las mujeres quedan rezagadas.
+
+-   **Estancamiento:** No hubo recuperación del poder adquisitivo. Lejos de un rebote, los ingresos bajos parecen haberse cementado en niveles de subsistencia tras el shock inflacionario.
+
+### 2.1. La Dispersión de la Riqueza
+
+El promedio a menudo enmascara las desigualdades internas de cada grupo. Este gráfico de violines permite visualizar la distribución completa de los ingresos y evaluar la dispersión real en cada categoría.
+
+::: {.flourish-embed .flourish-scatter data-src="visualisation/27145925"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript><img src="https://public.flourish.studio/visualisation/27145925/thumbnail" alt="scatter visualization" width="100%"/></noscript>
+:::
+
+Al observar la forma de los datos, surgen realidades contrastantes:
+
+-   **Compresión en la Informalidad:** Los gráficos de base ancha y corta evidencian nula variabilidad. La informalidad funciona como una trampa de ingresos bajos, anulando cualquier posibilidad de ascenso económico.
+-   **El Refugio de la Formalidad:** Es en la categoría Asalariado Formal donde los violines de hombres y mujeres son más parecidos en forma y altura. Esto sugiere que el marco institucionalactúa como un amortiguador eficaz contra la brecha de género.
+-   **Heterogeneidad Empresarial:** La categoría Patrón muestra la máxima dispersión. Conviven realidades opuestas: la precariedad del pequeño comercio y la acumulación de capital de empresarios de mayor escala.
+-   **Segregación Vertical:** Los extremos superiores son casi exclusivamente masculinos. Al alternar entre 2019 y 2025, se confirma que la barrera para que las mujeres accedan a la cima salarial es una rigidez sistémica que la crisis no ha logrado romper.
+
+## 3. Brechas de Género: Educación y Jefatura
+
+La perspectiva de género no constituye un capítulo aislado en este análisis, sino una dimensión estructural que atraviesa todas las variables: desde la composición del hogar hasta la precariedad laboral. A continuación, profundizamos en la relación entre educación, ingresos y poder, donde las brechas se hacen más evidentes.
+
+### 3.1. La Diferencia Educativa
+
+¿Garantiza la educación igualdad salarial? Este gráfico de pendientes contrasta el ingreso real por nivel educativo y género entre 2019 y 2025.
+
+::: {.flourish-embed .flourish-slope data-src="visualisation/27147136"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript><img src="https://public.flourish.studio/visualisation/27147136/thumbnail" alt="slope visualization" width="100%"/></noscript>
+:::
+
+Los datos revelan una depreciación del capital humano con un claro sesgo discriminatorio:
+
+-   **Retorno Diferencial:** La educación rinde menos para las mujeres. En todos los niveles educativos, la línea femenina se ubica por debajo de la masculina. La brecha es máxima en el nivel universitario: una profesional mujer gana significativamente menos que su par varón, evidenciando que el título no elimina la penalización de género.
+
+-   **Empobrecimiento Generalizado:** La pendiente negativa en todas las categorías confirma la caída del salario real. Sin embargo, la mujer profesional de 2025 apenas supera en ingresos al varón con secundaria completa, lo que sugiere una subvaloración sistémica de la fuerza laboral femenina calificada.
+
+### 3.2. Tipologías de Jefatura y Clase Social
+
+Más allá del ingreso, analizamos el poder económico. Este gráfico clasifica a las mujeres según si son Jefas y/o Sustentadoras principales, desglosado por deciles de ingreso.
+
+::: {.flourish-embed .flourish-chart data-src="visualisation/27153040"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript>
+
+![chart visualization](https://public.flourish.studio/visualisation/27153040/thumbnail){width="100%"}
+
+</noscript>
+:::
+
+La distribución del rol femenino varía radicalmente según el estrato social:
+
+-   **Sostén en la Vulnerabilidad (Deciles 1-3):** En la base de la pirámide (barras celestes), predomina la mujer "Jefa y Sustentadora". En los hogares pobres, las mujeres no solo lideran administrativamente, sino que son las proveedoras económicas absolutas.
+
+-   **Dependencia en la Riqueza (Deciles 8-10):** A medida que aumentan los ingresos, crece la categoría **"No Jefa y No Sustentadora"** (barras violetas). En los sectores acomodados, persiste el modelo tradicional donde la mujer ocupa un rol secundario en la provisión de recursos.
+
+-   **Inercia ante la Crisis (2019 vs 2025):** Al comparar ambos periodos, la estructura se mantiene, la crisis económica no alteró los roles de género: no democratizó la carga del sostén en las clases altas ni alivió la responsabilidad de las mujeres en los sectores bajos.
+
+La autonomía económica femenina en Córdoba parece estar impulsada más por la necesidad de supervivencia en los sectores bajos que por una ruptura de roles tradicionales en los sectores altos.
+
+## 4. La Composición del Bienestar: Ingresos, Tiempo y Vulnerabilidad
+
+Finalmente, analizamos la calidad del sustento. No basta con observar cuánto se gana, sino cómo se generan esos ingresos y a qué costo temporal.
+
+### 4.1. ¿Trabajo o Asistencia? La Estructura del Ingreso
+
+Este gráfico de barras apiladas descompone el ingreso total familiar según su fuente (Laboral vs. No Laboral) para cada decil y género.
+
+::: {.flourish-embed .flourish-chart data-src="visualisation/27156916"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript><img src="https://public.flourish.studio/visualisation/27156916/thumbnail" alt="chart visualization" width="100%"/></noscript>
+:::
+
+La dependencia estatal dibuja una curva regresiva clara:
+
+-   **Subsidiaridad en la Base:** En los deciles 1 y 2, el Ingreso No Laboral ocupa una proporción mayoritaria en 2019 algo que es sorprendente es que en 2025 los ingresos no laborales cayeron sustancialmente en el decil 1. Esto indica igualmente que los hogares más pobres dependen estructuralmente de transferencias estatales y ayudas sociales, más que de ingresos genuinos del mercado de trabajo.
+
+-   **Ruptura de Hogares Vulnerables:** Contrario a lo esperado en un contexto de crisis, se observa una caída sustancial de la participación de los ingresos no laborales en el decil más pobre respecto a 2019. Esto podría no indicar menos asistencia, sino una dilución de los subsidios: la "ruptura de hogares" fragmenta el ingreso total, haciendo que la ayuda estatal tenga menos peso relativo frente a la precariedad laboral extrema.
+
+-   **Autonomía en la Cima:** A partir del decil 5, la matriz cambia drásticamente. El ingreso laboral pasa a explicar casi la totalidad de los recursos, evidenciando que la clase media y alta se sostiene mediante el mercado, mientras que la pobreza queda asistida.
+
+### 4.2. La Economía del Tiempo
+
+El bienestar también es tiempo. Este diagrama de Sankey ilustra la conformidad con la carga horaria laboral, contrastando 2019 con 2025.
+
+::: {.flourish-embed .flourish-sankey data-src="visualisation/27154916"}
+```{=html}
+<script src="https://public.flourish.studio/resources/embed.js"></script>
+```
+
+<noscript><img src="https://public.flourish.studio/visualisation/27154916/thumbnail" alt="sankey visualization" width="100%"/></noscript>
+:::
+
+Los flujos revelan una tensión creciente entre necesidad y disponibilidad:
+
+-   **Subocupación Demandante**: Se observa un flujo considerable de mujeres que, aunque trabajan, no alcanzan una jornada completa y expresan deseo de trabajar más. Esto sugiere que la baja carga horaria en el empleo femenino no siempre es una elección, sino una restricción del mercado o de cuidados.
+
+### 4.3 Vulnerabilidad Multidimensional
+
+La precariedad rara vez se presenta aislada. El gráfico "Upset" permite visualizar la intersección de múltiples factores de riesgo (bajos ingresos, género, carga horaria) simultáneamente.
+
+![Vulnerabilidad Laboral 2019](upset_vulnerabilidad_2019.png){width="100%"}
+
+![Vulnerabilidad Laboral 2025](upset_vulnerabilidad_2025.png){width="100%"}
+
+El análisis de conjuntos destaca la acumulación de desventajas:
+
+-   **Persistencia del Riesgo:** Tanto en 2019 como en 2025, las intersecciones más frecuentes combinan Hombre + Ingreso Alto + Jornada completa. En cambio en cuanto a la categoría femenina se repite más: Mujer + Ingreso Bajo + Jornada Reducida.
+
+-   **Feminización Estructural:** Las mujeres aparecen sistemáticamente sobrerrepresentadas en las combinaciones de mayor vulnerabilidad en ambos años, confirmando que la precarización tiene un sesgo de género que trasciende la coyuntura inflacionaria.
+
+## Conclusiones
+
+El recorrido visual a través de los microdatos de la EPH (2019-2025) permite afirmar que la crisis inflacionaria en Córdoba no actuó como un nivelador general, sino como un catalizador de desigualdades preexistentes.
+
+La evidencia empírica sostiene tres hallazgos estructurales:
+
+1.  **La Feminización de la Precariedad:** La variable de género demostró ser transversal y determinante. Desde la jefatura invisible en los hogares hasta la brecha salarial que persiste incluso ante mayores niveles educativos, las mujeres enfrentan una penalización sistémica que combina menores ingresos con mayores cargas de cuidado.
+
+2.  **La Inercia de la Informalidad:** Los gráficos de dispersión y violines confirmaron la existencia de un piso pegajoso. Para los trabajadores informales y cuentapropistas, la inflación no solo erosionó sus ingresos, sino que cementó su posición en la base de la pirámide, anulando las posibilidades de movilidad social ascendente.
+
+3.  **La Dualidad del Sustento:** La polarización entre una clase alta sostenida por el mercado y una base social dependiente de ingresos no laborales revela una fractura en la matriz de bienestar.
+
+En definitiva, la Triple Frontera de vulnerabilidad (Ser Mujer, Tener Bajos Ingresos y Subocupación Horaria) no es una coyuntura aislada de 2025, sino una deuda estructural que la dinámica económica reciente ha profundizado.
